@@ -1,4 +1,6 @@
 # KinetiCandles
+[![DOI](https://zenodo.org/badge/github/947806919.svg)](https://doi.org/10.5281/zenodo.24979909)
+
 Just riding the life K-line wave, haha.
 
 ### Decoding Patterns From Financial Visualization to Physical Wellbeing
